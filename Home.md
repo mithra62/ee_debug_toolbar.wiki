@@ -1,0 +1,1 @@
+Welcome to the ee_debug_toolbar wiki!
