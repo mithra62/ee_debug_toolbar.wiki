@@ -1,1 +1,1 @@
-Welcome to the ee_debug_toolbar wiki!
+EE Debug Toolbar adds an unobtrusive interface for debugging output on an [ExpressionEngine](http://expressionengine.com "ExpressionEngine") 2 site. Replaces default Profiler and Template Debugger provided with ExpressionEngine.
