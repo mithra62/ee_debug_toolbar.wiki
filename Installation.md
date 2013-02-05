@@ -1,4 +1,4 @@
-EE Debug Toolbar is compatible with [http://www.devdemon.com/updater/](Updater from DevDemon). For manual installation follow the below steps:
+EE Debug Toolbar is compatible with [Updater from DevDemon](http://www.devdemon.com/updater/). For manual installation follow the below steps:
 
 1. Unzip the download
 2. Upload both folders the extracted folder to your ExpressionEngine third party folder usually located at: /system/expressionengine/third_party/
