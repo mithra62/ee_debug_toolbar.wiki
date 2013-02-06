@@ -9,6 +9,7 @@ then later...
 
 `$this->EE->benchmark->mark('your_benchmark_name_stop');`
 
+### Key Naming Convention
 To have your benchmark names readable within the Toolbar you have to follow a couple conventions. 
 
 1. Your benchmark names should end in either the string "_start" or "_end".
