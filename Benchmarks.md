@@ -4,7 +4,9 @@ This being ExpressionEngine, your benchmarking tool is the [benchmarks](http://c
 
 Within your PHP scripts you'll essentially want to have 2 calls (a start and a stop) to the below methods:
 `$this->EE->benchmark->mark('your_benchmark_name_start');`
+
 then later...
+
 `$this->EE->benchmark->mark('your_benchmark_name_stop');`
 
 To have your benchmark names readable within the Toolbar you have to follow a couple conventions. 
