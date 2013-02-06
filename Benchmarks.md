@@ -5,5 +5,5 @@ To have your [benchmarks](http://codeigniter.com/user_guide/libraries/benchmark.
 
 	`ucwords(str_replace(array('_', '-'), ' ', $key))`
 
-## Examples #
+### Examples
 'debug\_toolbar\_start' and 'debug\_toolbar\_end'
