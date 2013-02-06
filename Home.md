@@ -8,3 +8,4 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 
 ## Developers
 * [[Creating Themes]]
+* [[Benchmarks]]
