@@ -1,0 +1,1 @@
+You can choose a different theme from the Extension Settings area. Go to the Extensions page and click on Settings for EE Debug Toolbar.
