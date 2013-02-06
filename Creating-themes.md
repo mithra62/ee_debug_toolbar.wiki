@@ -1,0 +1,1 @@
+To create a theme basically just copy/paste an existing theme and rename to whatever you want. You have complete control over the styling, images, JavaScript, and graphs. Or not. Only change what you want and you should have no issues. 
