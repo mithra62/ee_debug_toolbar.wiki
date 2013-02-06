@@ -1,4 +1,4 @@
-This being ExpressionEngine, your benchmarking tool is the [benchmarks](http://codeigniter.com/user_guide/libraries/benchmark.html "CodeIgniter Benchmarks") library.
+This being ExpressionEngine, your benchmarking tool is the [benchmarks](http://codeigniter.com/user_guide/libraries/benchmark.html "CodeIgniter Benchmarks") library. The CodeIgniter Benchmark library is only a timer so the benchmarks are useful for determining bottlenecks in your code.
 
 ### Example
 
