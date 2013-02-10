@@ -1,1 +1,19 @@
-To create a theme basically just copy/paste an existing theme and rename to whatever you want. You have complete control over the styling, images, JavaScript, and graphs. Or not. Only change what you want and you should have no issues. 
+## Basic Theme
+
+To create a theme you basically have to do the following:
+
+1. Create a folder in the `third_party/ee_debug_toolbar/themes` directory. Give it the same name as your theme.
+2. Create a directory in your theme folder called `css`. For example, `themes/your_theme_name`.
+3. Create a file called `ee_debug_toolbar.css` in the css directory. 
+
+Be sure to take a look at an existing theme to get an overview of what classes are available. The Bootstrap theme is a good example of a basic theme. 
+
+## Advanced Themes
+
+In addition to the above, you can also create more advanced functionality and have full control over the presentation of your theme. You can override the main theme JavaScript, Graph, and images (as well as the CSS).
+
+**Be aware:** if any of the below directories exist the Toolbar will assume you have the appropriate resources available. 
+
+To start, you should really just copy/paste the "default" theme into it's own folder. This theme has all the resources used and the folder hierarchy will match perfectly if you do this. Name it whatever you like. 
+
+Start customizing away. You have 100% complete control over all the theme options. You can change all the theme JavsScript, the template graph, as well as all the icon graphics.
