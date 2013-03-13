@@ -16,6 +16,7 @@ The library is available as the `eedt` JS global object.
     eedt.ready(callback)
 
 * __callback__ - Function to be invoked when `eedt` library is ready
+* __return__ - Null
 
 Specify a function to be called when the `eedt` library is fully loaded. Callback recieves two arguments: jQuery object and the `eedt` object.
 
@@ -36,7 +37,7 @@ eedt.ready(function($, eedt){
 * __class_name__ - Name of PHP class to be loaded and instantiated
 * __method_name__ - Name of PHP method to be called
 * __callback__ - Optional, Function to be invoked on request finishes
-* __returns__ - jQuery.Deferred
+* __return__ - jQuery.Deferred
 
 Perform an asynchronous HTTP (AJAX) request with a specified PHP class & method.
 
@@ -46,5 +47,39 @@ __NB:__ EEDT implements a security protocol whereby the class specified in the `
 
 __Example__
 ```javascript
+eedt.ajax('Eedt_memory_history_ext', 'fetch_memory_and_sql_usage', function(){
+    //Code
+});
 
+//Or
+
+eedt.ajax('Eedt_memory_history_ext', 'fetch_memory_and_sql_usage').done(function(){
+    //Code
+});
 ```
+
+## on()
+
+   eedt.on(panel_name, event_name [, callback])
+
+* __panel_name__ - Name of the panel to listen for events
+* __event_name__ - Name of the event
+* __callback__ - Optional, Function to be invoked on request finishes
+* __return__ - Null
+
+Attach an event handler to a panel event.
+
+Since debug panel contents are only fetched and inserted into the toolbar when the panel toolbar button is clicked, if you wish to perform any setup or trigger functionality when the your panel is opened and closed, you must attach event handlers to your panel.
+
+Valid panel events are:
+* `init`
+* `open`
+* `close`
+
+__NB:__ The first time a panel is opened, the `init` method is called, but the `open` event is not triggered, even though the panel has opened for the first time. The `open` method only fires from the second opening of the panel.  This is due to the asynchronous nature of the panel loading (the panel has already opened by the time the `init` event fires).
+
+__Example__
+```javascript
+eedt.on('memory_history', 'init', function(){
+    //Code
+})
