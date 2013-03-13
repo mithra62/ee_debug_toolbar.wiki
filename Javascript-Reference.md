@@ -60,7 +60,7 @@ eedt.ajax('Eedt_memory_history_ext', 'fetch_memory_and_sql_usage').done(function
 
 ## on()
 
-   eedt.on(panel_name, event_name [, callback])
+    eedt.on(panel_name, event_name [, callback])
 
 * __panel_name__ - Name of the panel to listen for events
 * __event_name__ - Name of the event
