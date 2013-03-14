@@ -54,7 +54,7 @@ public function ee_debug_toolbar_add_panel(array $panels, array $view)
 	
 	$panels['my_custom_panel'] = new Eedt_panel_model();
 	$panels['my_custom_panel']->set_name('my_custom_panel');
-	$panels['my_custom_panel']->set_button_icon(URL_THIRD_THEMES.'my_custom_panel/images/logs.png');
+	$panels['my_custom_panel']->set_button_icon(URL_THIRD_THEMES.'my_custom_panel/images/my_custom_panel.png');
 	$panels['my_custom_panel']->set_button_label("Toolbar button label");
 	$panels['my_custom_panel']->set_output($this->EE->load->view('custom_view', $vars, TRUE));
 	
