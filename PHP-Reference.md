@@ -59,11 +59,11 @@ Get panel short name
 
 	get_button_icon_alt_text()
 
-## set_output()
-	set_output($html = "")
+## set_panel_contents()
+	set_panel_contents($html = "")
 
-## get_output()
-	get_output()
+## get_panel_contents()
+	get_panel_contents()
 
 ## set_panel_css_class()
 	set_panel_css_class($css)
