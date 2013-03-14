@@ -170,6 +170,8 @@ eedt.ready(function($, eedt){
 })
 ```
 
+***
+
 # Eedt_panel API
 
 Internally, `eedt` handles all panels as instances of the `Eedt_panel` JS class. You can retrieve a panel instance by calling the `eedt.panel('panel_name')`.
