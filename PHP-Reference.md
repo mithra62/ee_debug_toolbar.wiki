@@ -12,7 +12,7 @@ Its always important to keep your code organised, so we recommend you use CodeIg
 
 # Eedt_panel_model API
 
-## set_name()_
+## set_name()
 
 	set_name($name)
 
@@ -21,7 +21,7 @@ Its always important to keep your code organised, so we recommend you use CodeIg
 
 Set panel short name
 
-## get_name()_
+## get_name()
 
 	get_name()
 
