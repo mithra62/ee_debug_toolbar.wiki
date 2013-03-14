@@ -9,25 +9,6 @@ The library is available as the `eedt` JS global object.
 
 ***
 
-## ready()
-
-    eedt.ready(callback)
-
-* __callback__ - Function to be invoked when `eedt` library is ready
-* __return__ - Null
-
-Specify a function to be called when the `eedt` library is fully loaded. Callback recieves two arguments: jQuery object and the `eedt` object.
-
-Since the eedt.js library depends on jQuery (and will load it dynamically if not present on the page) this method is useful for running code that depends on jQuery being present or that needs to communicate with PHP scripts using the `eedt.ajax()` method.
-
-__Example__
-
-```javascript
-eedt.ready(function($, eedt){
-	//Code
-})
-```
-
 ## ajax()
 
     eedt.ajax(class_name, method_name [, callback])
@@ -35,7 +16,7 @@ eedt.ready(function($, eedt){
 * __class_name__ - Name of PHP class to be loaded and instantiated
 * __method_name__ - Name of PHP method to be called
 * __callback__ - Optional, Function to be invoked on request finishes
-* __return__ - jQuery.Deferred
+* __return__ - `jQuery.Deferred`
 
 Perform an asynchronous HTTP (AJAX) request with a specified PHP class & method.
 
@@ -52,6 +33,64 @@ eedt.ajax('Eedt_memory_history_ext', 'fetch_memory_and_sql_usage', function(){
 //Or
 
 eedt.ajax('Eedt_memory_history_ext', 'fetch_memory_and_sql_usage').done(function(){
+    //Code
+});
+```
+
+## closePanels()
+
+    eedt.closePanels()
+
+* __return__ - Null
+
+Close all EEDT panels
+
+
+## loadCss()
+
+    eedt.loadCss(css_url [, callback])
+
+* __css_url__ - Full URL of the CSS file to be loaded
+* __callback__ - Optional, Function to be invoked on request finishes
+* __return__ - `jQuery.Deferred`
+
+Load CSS file into current page.
+
+Method will parse provided URL to attempt to determine if the URL is local or not. If local, the full URL to the site `themes/third_party` folder will be prepended to the provided URI.
+
+__Example__
+```javascript
+eedt.loadCss('https://raw.github.com/jquery/jquery-ui/master/themes/base/jquery.ui.base.css', function() {
+    //Code
+});
+```
+
+## loadScript()
+
+    eedt.loadScript(script_url [, callback])
+
+* __script_url__ - Full URL of the JS file to be loaded
+* __callback__ - Optional, Function to be invoked on request finishes
+* __return__ - `jQuery.Deferred`
+
+Load javascript file into current page.
+
+Method will parse provided URL to attempt to determine if the URL is local or not. If local, the full URL to the site `themes/third_party` folder will be prepended to the provided URI.
+
+__Example__
+```javascript
+eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.min.js', function() {
+    //Code
+});
+
+//Relative URLs are assumed to be relative to third_party themes
+eedt.loadScript('custom_toolbar_extension/js/script.js', function() {
+    //Script is loaded from:
+    //http://example.com/themes/third_party/custom_toolbar_extension/js/script.js
+});
+
+//Since method returns Deferred object, and alternate syntax is also available:
+eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.min.js').done(function() {
     //Code
 });
 ```
@@ -83,69 +122,12 @@ eedt.on('memory_history', 'init', function(){
 })
 ```
 
-## closePanels()
-
-    eedt.closePanels()
-
-* __return__ - Null
-
-Close all EEDT panels
-
-## loadScript()
-
-    eedt.loadScript(script_url [, callback])
-
-* __script_url__ - Full URL of the JS file to be loaded
-* __callback__ - Optional, Function to be invoked on request finishes
-* __return__ - jQuery.Deferred
-
-Load javascript file into current page.
-
-Method will parse provided URL to attempt to determine if the URL is local or not. If local, the full URL to the site `themes/third_party` folder will be prepended to the provided URI.
-
-__Example__
-```javascript
-eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.min.js', function() {
-    //Code
-});
-
-//Relative URLs are assumed to be relative to third_party themes
-eedt.loadScript('custom_toolbar_extension/js/script.js', function() {
-    //Script is loaded from:
-    //http://example.com/themes/third_party/custom_toolbar_extension/js/script.js
-});
-
-//Since method returns Deferred object, and alternate syntax is also available:
-eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.min.js').done(function() {
-    //Code
-});
-```
-
-## loadCss()
-
-    eedt.loadCss(css_url [, callback])
-
-* __css_url__ - Full URL of the CSS file to be loaded
-* __callback__ - Optional, Function to be invoked on request finishes
-* __return__ - jQuery.Deferred
-
-Load CSS file into current page.
-
-Method will parse provided URL to attempt to determine if the URL is local or not. If local, the full URL to the site `themes/third_party` folder will be prepended to the provided URI.
-
-__Example__
-```javascript
-eedt.loadCss('https://raw.github.com/jquery/jquery-ui/master/themes/base/jquery.ui.base.css', function() {
-    //Code
-});
-```
-
 ## panel()
 
     eedt.panel(panel_name)
 
 * __panel_name__ - Name of the panel to be retrieved
-* __returns__ - Eedt_panel instance
+* __returns__ - `Eedt_panel` instance
 
 Retrieve a loaded panel instance.
 
@@ -159,4 +141,23 @@ memoryPanel.close();
 memoryPanel.toggle(); // Toggle open / close
 memoryPanel.loading(true); //Show loading indicator
 memoryPanel.loading(false); // Hide loading indicator
+```
+
+## ready()
+
+    eedt.ready(callback)
+
+* __callback__ - Function to be invoked when `eedt` library is ready
+* __return__ - Null
+
+Specify a function to be called when the `eedt` library is fully loaded. Callback recieves two arguments: jQuery object and the `eedt` object.
+
+Since the eedt.js library depends on jQuery (and will load it dynamically if not present on the page) this method is useful for running code that depends on jQuery being present or that needs to communicate with PHP scripts using the `eedt.ajax()` method.
+
+__Example__
+
+```javascript
+eedt.ready(function($, eedt){
+	//Code
+})
 ```
