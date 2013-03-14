@@ -21,3 +21,17 @@ In addition to the above, you can also create more advanced functionality and ha
 To start, you should really just copy/paste the "default" theme into it's own folder. This theme has all the resources used and the folder hierarchy will match perfectly if you do this. Name it whatever you like. 
 
 Start customizing away. You have 100% complete control over all the theme options. You can change all the theme JavsScript, the template graph, as well as all the icon graphics.
+
+## Theme Credits 
+Theme designers have the option of including a special config.php file with their theme to include details about their theme. For example, you can include copy to credit icon designers (to comply with licensing) or whatever you want. 
+
+To start, just create a file called `config.php` in your main theme directory. For example, in the Hot Dog Stand theme the file is located at `/themes/third_party/ee_debug_toolbar/themes/hot_dog_stand/config.php`.
+
+Inside the config file just include an array like the below and modify as desired:
+```
+<?php  if (!defined('BASEPATH')) exit('No direct script access allowed');
+
+$theme_credits = array(
+		'credit_blurb' => 'Here is my credit!',
+);
+```
