@@ -9,5 +9,6 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 ## Developers
 * [[Themes]]
 * [[Creating custom debug panels]]
+* [[PHP Reference]]
 * [[Javascript Reference]]
 * [[Benchmarks]]
