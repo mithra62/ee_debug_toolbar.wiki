@@ -1,25 +1,25 @@
-The ExpressionEngine Debug Toolbar (EEDT) is fully extensible and adding your own debug panels is very easy.
+The ExpressionEngine Debug Toolbar (EEDT) is fully extensible and adding your own debug panels can be done from any EE add-on extension.
 
-The following process roughly outlines the process:
+A rough outline of the process:
 
-1. Create an ExpressionEngine extension the hooks into our custom EEDT hooks.
-2. When your extension is called, create an instance of `Eedt_panel_model`, customise it to your needs and return it.
+1. Create an ExpressionEngine extension that hooks into our custom EEDT hooks.
+2. When your extension is called, create an instance of the `Eedt_panel_model` class, customise it to your needs and return it.
 3. Thats it!
 
-The process really is that simple.  If you want to provide more advanced functionality then EEDT provides a full PHP and JS API.
+If you want to provide more advanced functionality then EEDT provides a full PHP and JS API that will not only let you change the look and functionality of your debug panel, but also break out of the "panel" paradigm and create fully featured page widgets.
 
 ### A few important concepts
 
 __Panel output caching__
-By default, the EEDT tries to keep its page footprint as small as possible. As such, any HTML contents you provide for your panel will actually be loaded and inserted into the panel dynamically when a user clicks your panels toolbar button.  Thankfully, this entire process is hidden from you, so you can focus on simply building your own custom debug panel.
+By default, the EEDT tries to keep its page footprint as small as possible. As such, any HTML contents you provide for your panel will actually be loaded and inserted into the panel dynamically when a user clicks your panel's toolbar button.  Thankfully, this entire process is hidden from you, so you can focus on simply building your own custom debug panel.
 
 __Ajax communication__
 The `eedt` JS library provides convenience methods for communicating with your PHP scripts. It is important to remember that any performance measurements you make during the AJAX request will be for the __wrong__ page request, since the page load will have already occured.
 
 ## Create an ExpressionEngine extension
-First step is to simply create your panel extension. If unsure, checkout the official [ExpressiionEngine docs](http://ellislab.com/expressionengine/user-guide/development/extensions.html).
+First step is to simply create your panel extension. If unsure, checkout the official [ExpressionEngine docs](http://ellislab.com/expressionengine/user-guide/development/extensions.html).
 
-The extension hook used when creating the extension is called `ee_debug_toolbar_add_panel`.  Your activate extension method could look like:
+The extension hook used when creating the extension is called `ee_debug_toolbar_add_panel`.  Your activate extension method could look like this:
 
 ```php
 <?php
