@@ -10,7 +10,7 @@ The library is available as the `eedt` JS global object.
 ### Loading on demand
 In order to keep the EEDT's footprint on the page as small as possible, the contents of each debug panel, its CSS and JS resources are all loaded on demand when the user clicks on the respective toolbar button.
 
-Hence when providing JS with your EEDT panel, you must bind to a panel event such the `init` or `open`. This 
+Hence when providing JS with your EEDT panel, you must bind to a panel event such the `init`. This will ensure that your JS initializes at the correct time but just as importantly, that it doesn't initialize if it is not needed.
 
 ***
 
