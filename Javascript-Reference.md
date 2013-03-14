@@ -7,6 +7,11 @@ The ExpressionEngine Developer Toolbar (EEDT) loads a javascript library called 
 
 The library is available as the `eedt` JS global object.
 
+### Loading on demand
+In order to keep the EEDT's footprint on the page as small as possible, the contents of each debug panel, its CSS and JS resources are all loaded on demand when the user clicks on the respective toolbar button.
+
+Hence when providing JS with your EEDT panel, you must bind to a panel event such the `init` or `open`. This 
+
 ***
 
 ## ajax()
@@ -105,6 +110,8 @@ eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.
 * __return__ - Null
 
 Attach an event handler to a panel event.
+
+Callback receives a single argument: the `Eedt_panel` instance for the specified panel in the `panel_name` argument.
 
 Since debug panel contents are only fetched and inserted into the toolbar when the panel toolbar button is clicked, if you wish to perform any setup or trigger functionality when the your panel is opened and closed, you must attach event handlers to your panel.
 
