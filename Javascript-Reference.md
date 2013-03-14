@@ -13,7 +13,7 @@ In order to keep the EEDT's footprint on the page as small as possible, the cont
 Hence when providing JS with your EEDT panel, you must bind to a panel event such the `init`. This will ensure that your JS initializes at the correct time but just as importantly, that it doesn't initialize if it is not needed.
 
 ***
-# Eedt.js API
+# Eedt API
 
 ## ajax()
 
@@ -103,11 +103,11 @@ eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.
 
 ## on()
 
-    eedt.on(panel_name, event_name [, callback])
+    eedt.on(panel_name, event_name, callback)
 
 * __panel_name__ - Name of the panel to listen for events
 * __event_name__ - Name of the event
-* __callback__ - Optional, Function to be invoked on request finishes
+* __callback__ - Function to be invoked on request finishes
 * __return__ - Null
 
 Attach an event handler to a panel event.
@@ -169,3 +169,98 @@ eedt.ready(function($, eedt){
 	//Code
 })
 ```
+
+# Eedt_panel API
+
+Internally, `eedt` handles all panels as instances of the `Eedt_panel` JS class. You can retrieve a panel instance by calling the `eedt.panel('panel_name')`.
+
+
+
+## close()
+
+	eedt.open();
+
+* __return__ - Null
+
+Closes the panel
+
+__Example__
+
+```javascript
+eedt.panel('panel_name').close();
+```
+
+## loading()
+
+	eedt.loading(show);
+
+* __show__ - Boolean, specifies whether to show (true) or hide (false) the loading indicator
+* __return__ - Null
+
+Toggles the panel open or closed
+
+__Example__
+
+```javascript
+eedt.panel('panel_name').loading(true);
+```
+
+## on()
+
+	eedt.on(event_name, callback);
+
+* __event_name__ - Name of the event
+* __callback__ - Function to be invoked on request finishes
+* __return__ - Null
+
+Attach an event handler to a panel event.
+
+Callback receives a single argument: the `Eedt_panel` instance for the specified panel in the `panel_name` argument.
+
+Since debug panel contents are only fetched and inserted into the toolbar when the panel toolbar button is clicked, if you wish to perform any setup or trigger functionality when the your panel is opened and closed, you must attach event handlers to your panel.
+
+Valid panel events are:
+
+* `init`
+* `open`
+* `close`
+
+__NB:__ The first time a panel is opened, the `init` method is called, but the `open` event is not triggered, even though the panel has opened for the first time. The `open` method only fires from the second opening of the panel.  This is due to the asynchronous nature of the panel loading (the panel has already opened by the time the `init` event fires).
+
+__Example__
+
+```javascript
+eedt.panel('panel_name').on('init', function(){
+	//Code
+});
+```
+
+## open()
+
+	eedt.open();
+
+* __return__ - Null
+
+Opens the panel
+
+__Example__
+
+```javascript
+eedt.panel('panel_name').open();
+```
+
+## toggle()
+
+	eedt.toggle();
+
+* __return__ - Null
+
+Toggles the panel open or closed
+
+__Example__
+
+```javascript
+eedt.panel('panel_name').toggle();
+```
+
+
