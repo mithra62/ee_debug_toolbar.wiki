@@ -20,3 +20,5 @@ $config['ee_debug_toolbar']['max_sql_time'] = 0.1;
 
 ### Slow Query Viewer
 Performance Alerts adds an update to the Database panel to show which queries are possible performance issues. Clicking on "Slow Queries" will list said queries. 
+
+![Slow Query Viewer](http://www.mithra62.com/images/uploads/docs/ee_debug_toolbar_perf_alerts.png)
