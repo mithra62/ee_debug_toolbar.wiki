@@ -1,6 +1,6 @@
 A useful feature of the ExpressionEngine Debug Toolbar (EEDT) is that you can integrate your Panel's, or custom extension's, settings into the EEDT settings mechanism. Doing this has a couple advantages:
 
-> Note: this tutorial assumes you're already familiar with EEDT extension development and have read [[Creating a debug panel]]
+> Note: this tutorial assumes you're already familiar with EEDT extension development and have read [[Creating custom debug panels]]
 
 1. All settings are consolidated under one Settings Form (the EEDT one)
 2. Developers don't have to bother creating their own custom Settings Forms for their debug add-ons.
