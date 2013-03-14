@@ -22,6 +22,7 @@ First step is to simply create your panel extension. If unsure, checkout the off
 The extension hook used when creating the extension is called `ee_debug_toolbar_add_panel`.  Your activate extension method could look like:
 
 ```php
+<?php
 public function activate_extension()
 {
 	$data = array();
@@ -46,6 +47,7 @@ public function activate_extension()
 In this instance we specified for the hook to call a method called `ee_debug_toolbar_add_panel`. Here is what our method could look like:
 
 ```php
+<?php
 public function ee_debug_toolbar_add_panel(array $panels, array $view)
 {
 	$panels = ($this->EE->extensions->last_call != '' ? $this->EE->extensions->last_call : $panels);
