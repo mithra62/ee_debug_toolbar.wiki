@@ -9,6 +9,7 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 ## Panel Documentation
 
 * [[Performance Alerts Extension]]
+* [[Minimal Extension]]
 
 ## Developers
 * [[Themes]]
