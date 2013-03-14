@@ -1,5 +1,3 @@
-## Javascript Reference
-
 The ExpressionEngine Developer Toolbar (EEDT) loads a javascript library called `eedt.js`. The `eedt.js` library handles the entire EEDT lifecycle but also exposes an API that allows you to do the following:
 
 * Listen for toolbar events, such as _init_ and _ready_
@@ -98,6 +96,7 @@ Close all EEDT panels
     eedt.loadScript(script_url [, callback])
 
 * __script_url__ - Full URL of the JS file to be loaded
+* __callback__ - Optional, Function to be invoked on request finishes
 * __return__ - jQuery.Deferred
 
 Load javascript file into current page.
@@ -127,6 +126,7 @@ eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.
     eedt.loadCss(css_url [, callback])
 
 * __css_url__ - Full URL of the CSS file to be loaded
+* __callback__ - Optional, Function to be invoked on request finishes
 * __return__ - jQuery.Deferred
 
 Load CSS file into current page.
@@ -138,4 +138,25 @@ __Example__
 eedt.loadCss('https://raw.github.com/jquery/jquery-ui/master/themes/base/jquery.ui.base.css', function() {
     //Code
 });
+```
+
+## panel()
+
+    eedt.panel(panel_name)
+
+* __panel_name__ - Name of the panel to be retrieved
+* __returns__ - Eedt_panel instance
+
+Retrieve a loaded panel instance.
+
+This method allows you to retrieve the panel instance (and hence panel API) used internally by the `eedt` library.
+
+__Example__
+```javascript
+var memoryPanel = eedt.panel('memory_history');
+memoryPanel.open();
+memoryPanel.close();
+memoryPanel.toggle(); // Toggle open / close
+memoryPanel.loading(true); //Show loading indicator
+memoryPanel.loading(false); // Hide loading indicator
 ```
