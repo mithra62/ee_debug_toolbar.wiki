@@ -28,7 +28,7 @@ public function activate_extension()
 	$data = array();
 	
 	$data[] = array(
-			'class'     => 'My_custom_panel_ext;,
+			'class'     => 'My_custom_panel_ext',
 			'method'    => 'ee_debug_toolbar_add_panel',
 			'hook'      => 'ee_debug_toolbar_add_panel',
 			'settings'  => '',
