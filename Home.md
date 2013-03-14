@@ -7,7 +7,7 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 * [[Changelog]]
 
 ## Developers
-* [[Creating Themes]]
-* [[Creating a custom debug panel]]
+* [[Themes]]
+* [[Creating custom debug panels]]
 * [[Javascript Reference]]
 * [[Benchmarks]]
