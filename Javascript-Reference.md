@@ -83,3 +83,59 @@ __Example__
 eedt.on('memory_history', 'init', function(){
     //Code
 })
+```
+
+## closePanels()
+
+    eedt.closePanels()
+
+* __return__ - Null
+
+Close all EEDT panels
+
+## loadScript()
+
+    eedt.loadScript(script_url [, callback])
+
+* __script_url__ - Full URL of the JS file to be loaded
+* __return__ - jQuery.Deferred
+
+Load javascript file into current page.
+
+Method will parse provided URL to attempt to determine if the URL is local or not. If local, the full URL to the site `themes/third_party` folder will be prepended to the provided URI.
+
+__Example__
+```javascript
+eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.min.js', function() {
+    //Code
+});
+
+//Relative URLs are assumed to be relative to third_party themes
+eedt.loadScript('custom_toolbar_extension/js/script.js', function() {
+    //Script is loaded from:
+    //http://example.com/themes/third_party/custom_toolbar_extension/js/script.js
+});
+
+//Since method returns Deferred object, and alternate syntax is also available:
+eedt.loadScript('http://ajax.googleapis.com/ajax/libs/jqueryui/1.10.1/jquery-ui.min.js').done(function() {
+    //Code
+});
+```
+
+## loadCss()
+
+    eedt.loadCss(css_url [, callback])
+
+* __css_url__ - Full URL of the CSS file to be loaded
+* __return__ - jQuery.Deferred
+
+Load CSS file into current page.
+
+Method will parse provided URL to attempt to determine if the URL is local or not. If local, the full URL to the site `themes/third_party` folder will be prepended to the provided URI.
+
+__Example__
+```javascript
+eedt.loadCss('https://raw.github.com/jquery/jquery-ui/master/themes/base/jquery.ui.base.css', function() {
+    //Code
+});
+```
