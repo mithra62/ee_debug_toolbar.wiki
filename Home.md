@@ -11,13 +11,15 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 * [Variables](https://github.com/mithra62/ee_debug_toolbar/wiki/Variables Panel)
 * [Files](https://github.com/mithra62/ee_debug_toolbar/wiki/Files Panel)
 * [Memory](https://github.com/mithra62/ee_debug_toolbar/wiki/Memory Panel)
-* [Benchmarks](https://github.com/mithra62/ee_debug_toolbar/wiki/BenchmarksPanel)
+* [Benchmarks](https://github.com/mithra62/ee_debug_toolbar/wiki/Benchmarks Panel)
+* [Configuration](https://github.com/mithra62/ee_debug_toolbar/wiki/Configuration Panel)
 * [Database](https://github.com/mithra62/ee_debug_toolbar/wiki/Database Panel)
 
 ## Bundled Extensions
 
 * [[Performance Alerts Extension]]
 * [[Minimal Extension]]
+* [[Memory History Extension]]
 
 ## Developers
 * [[Themes Development]]
