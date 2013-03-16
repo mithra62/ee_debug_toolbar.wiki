@@ -10,6 +10,9 @@ Although the name might be misleading, if you are looking to create a front end 
 __Views__
 Its always important to keep your code organised, so we recommend you use CodeIgniter's view loading system to load your panel contents.  In order to have your panel contents loaded within your panel you must return your view as a string, so ensure that when calling the `set_panel_contents` method, you call CodeIgniter's `load->view()` method with a third argument of `TRUE` to indicate to the loader that you want the view returned as a string.
 
+    $panel = new Eedt_panel_model();
+    $panel->set_panel_contents($this->EE->load->view("view_name", array(), TRUE);
+
 # Eedt_panel_model API
 
 ## set_name()
