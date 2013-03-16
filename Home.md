@@ -17,9 +17,9 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 
 ## Bundled Extensions
 
-* [[Performance Alerts Extension]]
-* [[Minimal Extension]]
-* [[Memory History Extension]]
+* [[Performance Alerts]]
+* [[Minimal]]
+* [[Memory History]]
 
 ## Developers
 * [[Themes Development]]
