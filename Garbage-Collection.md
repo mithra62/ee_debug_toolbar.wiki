@@ -30,7 +30,7 @@ Determines whether a given `$file` is past the `$expires` property
 
 Deletes the given `$file`
 
-## run()
+### run()
 
 	run()
 
