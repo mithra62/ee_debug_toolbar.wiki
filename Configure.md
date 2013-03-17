@@ -1,6 +1,12 @@
 ## Basic Configuration
 You can choose a different theme from the Extension Settings area. Go to the Extensions page and click on Settings for EE Debug Toolbar.
 
+### Theme
+Select the theme you want the Toolbar to use.
+
+### Toolbar Position
+Where do you want the toolbar to appear on the page? (Top Left, Bottom Left, Top Right, Bottom Right)
+
 ## Config Overrides
 You can also use Config Overrides to set the settings for the toolbar. 
 
