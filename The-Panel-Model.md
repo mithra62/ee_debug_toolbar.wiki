@@ -1,15 +1,28 @@
-# Eedt_panel_model API
+## Eedt\_panel_model
 
-## set_name()
+The Eedt_panel_model API is your gateway for creating a fully customizable debugging front end.
+
+> You can *not* instantiate this class using the CI load mechanism. It has to be instantiated directly like the example.
+
+### Example
+
+	$panel = new Eedt_panel_model;
+	$pane->set_name('my_panel_name');
+
+
+## Methods
+Below are the available methods to you. 
+
+### set_name()
 
 	set_name($name)
 
-* __$name__ - Panel name. Used for panel identification in `eedt.js`.
+* __$name__ - Panel name. Toolbar short name (used in CSS and JS targeting)
 * __return__ - Null
 
 Set panel short name
 
-## get_name()
+### get_name()
 
 	get_name()
 
@@ -17,93 +30,162 @@ Set panel short name
 
 Get panel short name
 
-## get_target()
+### get_target()
 
 	get_target()
 
 * __return__ - String
 
-## set_button_label()
+Returns the auto-generated data-target used in DOM targeting
+
+### set\_button\_label()
 
 	set_button_label($label)
 
-## get_button_label()
+* __$label__ - Panel label
+* __return__ - Null
+
+Set panel short name
+
+### get\_button\_label()
 
 	get_button_label()
 
-## set_button_icon()
+* __return__ - String
+
+### set\_button\_icon()
 
 	set_button_icon($filename)
 
-## get_button_icon()
+* __$filename__ - Panel label
+* __return__ - Null
+
+The URL to the panel icon image
+
+### get\_button\_icon()
 
 	get_button_icon()
 
-## set_button_icon_alt_text()
+* __return__ - String
+
+### set\_button\_icon\_alt\_text()
 
 	set_button_icon_alt_text($text="")
 
-## get_button_icon_alt_text()
+* __$text__ - Panel Icon Alt attribute
+* __return__ - Null
+
+Set panel short name
+
+### get\_button\_icon\_alt\_text()
 
 	get_button_icon_alt_text()
 
-## set_panel_contents()
+* __return__ - String
+
+### set\_panel_contents()
 	set_panel_contents($html = "")
 
-## get_panel_contents()
+* __$html__ - The panel content
+* __return__ - Null
+
+The content to appear in your panel. 
+
+### get\_panel_contents()
 	get_panel_contents()
 
-## set_panel_css_class()
+* __return__ - String
+
+### set\_panel\_css_class()
 	set_panel_css_class($css)
 
-## get_panel_css_class()
+* __$css__ - Valid CSS Class 
+* __return__ - Null
+
+The CSS Class to attach to the panel button wrapper 
+
+### get\_panel\_css\_class()
 
 	get_panel_css_class()
 
-## add_js()
+* __return__ - String
+
+### add\_js()
 
 	add_js($filename, $page_load = FALSE)
 
-## get_js()
+* __$filename__ - URL to JS file 
+* __$page_load__ - Flag to have JS executed on page load 
+* __return__ - Null
+
+Any JS files the panel should load
+
+### get\_js()
 
 	get_js()
 
-## get_page_load_js()
+* __return__ - Array
+
+The array contains the "ondemand" loading JS
+
+### get\_page\_load\_js()
 
 	get_page_load_js()
 
-## add_css()
+* __return__ - Array
+
+The array contains the page load JS
+
+### add\_css()
 
 	add_css($filename, $page_load = FALSE)
 
-## get_css()
+* __$filename__ - URL to CSS file 
+* __$page_load__ - Flag to have CSS executed on page load 
+* __return__ - Null
+
+Any CSS files the panel should load
+
+### get\_css()
 
 	get_css()
 
-## get_page_load_css()
+* __return__ - Array
+
+The array contains the "ondemand" loading CSS
+
+### get\_page\_load_css()
 
 	get_page_load_css()
 
-## set_injection_point()
+* __return__ - Array
+
+The array contains the page load CSS
+
+### set\_injection_point()
 
 	set_injection_point($injection_point = Eedt_panel_model::PANEL_IN_TOOLBAR)
 
-## get_injection_point()
+### get\_injection_point()
 
 	get_injection_point()
 
-## set_show_button()
+### set\_show_button()
 
 	set_show_button($enabled = true)
 
-## show_button()
+### show_button()
 
 	show_button()
 
-## get_panel_fetch_url()
+* __return__ - Bool
+
+### set\_panel\_fetch_url()
+
+	set_panel_fetch_url($panel_fetch_url)
+
+### get\_panel\_fetch_url()
 
 	get_panel_fetch_url()
 
-## set_panel_fetch_url()
-
-	set_panel_fetch_url($panel_fetch_url)
+* __return__ - String
