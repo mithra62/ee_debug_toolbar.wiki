@@ -1,6 +1,6 @@
-## Eedt\_panel_model
+The Eedt\_panel\_model API is your gateway for creating a fully customizable debugging front end.
 
-The Eedt_panel_model API is your gateway for creating a fully customizable debugging front end.
+## Eedt\_panel_model
 
 > You can *not* instantiate this class using the CI load mechanism. It has to be instantiated directly like the example.
 
@@ -166,13 +166,33 @@ The array contains the page load CSS
 
 	set_injection_point($injection_point = Eedt_panel_model::PANEL_IN_TOOLBAR)
 
+* __$injection\_point__ - Placement of your HTML
+* __return__ - Null
+
+Where in the Toolbar HTML should your output be placed. Should use constant of:
+
+* Eedt_panel_model::PANEL_IN_TOOLBAR
+* Eedt_panel_model::PANEL_BEFORE_TOOLBAR
+* Eedt_panel_model::PANEL_AFTER_TOOLBAR
+
+	//example
+	$panel->set_injection_point(Eedt_panel_model::PANEL_IN_TOOLBAR);
+
+
 ### get\_injection_point()
 
 	get_injection_point()
 
+* __return__ - int
+
 ### set\_show_button()
 
 	set_show_button($enabled = true)
+
+* __$enabled__ -  Flag to enable/disable the panel button
+* __return__ - Null
+
+Should the Toolbar have a button for the panel?
 
 ### show_button()
 
@@ -183,6 +203,11 @@ The array contains the page load CSS
 ### set\_panel\_fetch_url()
 
 	set_panel_fetch_url($panel_fetch_url)
+
+* __$panel\_fetch\_url__ -  URL to fetch Panel Content
+* __return__ - Null
+
+Where to get the panel contents if the panel doesn't execute on initial page load.
 
 ### get\_panel\_fetch_url()
 
