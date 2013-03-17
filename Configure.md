@@ -4,18 +4,30 @@ You can choose a different theme from the Extension Settings area. Go to the Ext
 ## Config Overrides
 You can also use Config Overrides to set the settings for the toolbar. 
 
-The convention for Master Config:
+The convention for [Focus Lab LLC Master Config](https://github.com/focuslabllc/ee-master-config):
 
-`$env_config['ee_debug_toolbar']['theme'] = 'default';`
+```php
+<?php
+$env_config['ee_debug_toolbar']['theme'] = 'default';
+```
 
 or
 
-`$env_config['ee_debug_toolbar']['theme'] = 'bootstrap';`
+```php
+<?php
+$env_config['ee_debug_toolbar']['theme'] = 'bootstrap';
+```
 
 The convention for EE Config:
 
-`$config['ee_debug_toolbar']['theme'] = 'default';`
+```php
+<?php
+$config['ee_debug_toolbar']['theme'] = 'default';
+```
 
 or
 
-`$config['ee_debug_toolbar']['theme'] = 'bootstrap';`
+```php
+<?php
+$config['ee_debug_toolbar']['theme'] = 'bootstrap';
+```
