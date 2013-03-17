@@ -6,7 +6,7 @@ A rough outline of the process:
 2. When your extension is called, create an instance of the `Eedt_panel_model` class, customise it to your needs and return it.
 3. Thats it!
 
-If you want to provide more advanced functionality then EEDT provides a full PHP and JS API that will not only let you change the look and functionality of your debug panel, but also break out of the "panel" paradigm and create fully featured page widgets.
+If you want to provide more advanced functionality, EEDT provides a full PHP and JS API that will not only let you change the look and functionality of your debug panel, but also break out of the "panel" paradigm and create fully featured page widgets.
 
 ### A few important concepts
 
