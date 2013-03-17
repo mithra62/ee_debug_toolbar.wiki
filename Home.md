@@ -32,4 +32,5 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 ## Designers
 * [[Basic Themes]]
 * [[Advanced Themes]]
+* [[Theme Credits]]
 * [[Javascript Reference]]
