@@ -2,7 +2,7 @@
 You can choose a different theme from the Extension Settings area. Go to the Extensions page and click on Settings for EE Debug Toolbar.
 
 ### Theme
-Select the theme you want the Toolbar to use.
+Select the theme you want the Toolbar to use. EEDT ships with 3 themes (Default, Bootstrap, and Hot Dog Stand).
 
 ### Toolbar Position
 Where do you want the toolbar to appear on the page? (Top Left, Bottom Left, Top Right, Bottom Right)
