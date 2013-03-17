@@ -22,10 +22,14 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 * [[Memory History]]
 
 ## Developers
-* [[Themes Development]]
 * [[Creating custom debug panels]]
 * [[Add Custom Settings]]
 * [[PHP Reference]]
 * [[Hook Reference]]
 * [[Javascript Reference]]
 * [[Benchmarks]]
+
+## Designers
+* [[Basic Themes]]
+* [[Advanced Themes]]
+* [[Javascript Reference]]
