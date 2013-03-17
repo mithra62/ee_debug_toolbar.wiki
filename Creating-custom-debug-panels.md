@@ -1,4 +1,4 @@
-The ExpressionEngine Debug Toolbar (EEDT) is fully extensible and adding your own debug panels can be done from any EE add-on extension.
+The ExpressionEngine Debug Toolbar (EEDT) is fully extensible and adding your own debug panels can be done from any EE add-on extension. Creating custom ExpressionEngine Debug Toolbar (EEDT) panels starts with creating an extension that listens for the `ee_debug_toolbar_add_panel` hook. Your extension then simply needs to create an instance of the `Eedt_panel_model` class and customize it to your needs (see the [[Creating custom debug panels]]).
 
 A rough outline of the process:
 
@@ -15,6 +15,15 @@ By default, the EEDT tries to keep its page footprint as small as possible. As s
 
 __Ajax communication__
 The `eedt` JS library provides convenience methods for communicating with your PHP scripts. It is important to remember that any performance measurements you make during the AJAX request will be for the __wrong__ page request, since the page load will have already occured.
+
+__Not just panels__
+Although the name might be misleading, if you are looking to create a front end debugging widget that does not conform to the 'panel' paradigm (ie: open/closes on toolbar button click) you still need to create an `Eedt_panel_model` instance. Once instantiated, simply change the panel injection point to be outside the toolbar.
+
+__Views__
+Its always important to keep your code organized, so we recommend you use CodeIgniter's view loading system to load your panel contents.  In order to have your panel contents loaded within your panel you must return your view as a string, so ensure that when calling the `set_panel_contents` method, you call CodeIgniter's `load->view()` method with a third argument of `TRUE` to indicate to the loader that you want the view returned as a string.
+
+    $panel = new Eedt_panel_model();
+    $panel->set_panel_contents($this->EE->load->view("view_name", array(), TRUE);
 
 ## Create an ExpressionEngine extension
 First step is to simply create your panel extension. If unsure, checkout the official [ExpressionEngine docs](http://ellislab.com/expressionengine/user-guide/development/extensions.html).
