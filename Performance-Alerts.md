@@ -11,7 +11,8 @@ Performance Alerts will inspect your ExpressionEngine debug info and modify EEDT
 ### Configure
 By default, Performance Alerts comes with some logical presets for what *we* think makes for a good performance point but those values aren't for every developer or every project. You can change these values either in the EEDT Settings page or through EEDT Config Overrides like the below:
 
-```
+```php
+<?php
 $config['ee_debug_toolbar']['max_exec_time'] = 0.5;
 $config['ee_debug_toolbar']['max_memory'] = 10;
 $config['ee_debug_toolbar']['max_queries'] = 100;
