@@ -12,6 +12,3 @@ $this->EE->load->add_package_path(PATH_THIRD . 'ee_debug_toolbar/');
 * [[The Panel Model]]
 * [[Toolbar Library]]
 * [[Garbage Collection]]
-* [[Settings Model]]
-* [[Base Panel]]
-* [[XML Writer]]
