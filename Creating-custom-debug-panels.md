@@ -73,6 +73,32 @@ public function ee_debug_toolbar_add_panel(array $panels, array $view)
 
 As you can see, the `ee_debug_toolbar_add_panel` method is called with two arguments. The first argument is the panel array and the second is a collection of toolbar settings and values for use by our panel.
 
-In order to create a panel, we simply need to instantiate a new `Eedt_panel_model`, set some properties such as name, labels etc, add it onto the `$panels` array and then return it.
+In order to create a panel, we simply need to instantiate a new `Eedt_panel_model`, set some properties such as name, labels etc, add it onto the `$panels` array and then return it. See [[The Panel Model]] for all available methods).
 
 We've also used the `$this->EE->load->view('custom_view', $vars, TRUE)` to fetch the panel contents from a PHP view file as a string.
+
+### Advanced usage
+
+If your custom panel requires its own JS & CSS files, there are setter methods on the `Eedt_panel_model` that will allow you to specify as many as you want. You can even break out of the 'panel' paradigm (eg: creating a permanent overlay - See the bundled [Memory History extension](https://github.com/mithra62/ee_debug_toolbar/blob/hookah/system/expressionengine/third_party/eedt_memory_history/ext.eedt_memory_history.php) by specifying the panel injection point.
+
+See [[The Panel Model]] for full PHP API reference and also the [[Javascript Reference]] to learn about the various events and utilities available once your JS has loaded..
+
+```php
+<?php
+public function ee_debug_toolbar_add_panel(array $panels, array $view)
+{
+	$panels = ($this->EE->extensions->last_call != '' ? $this->EE->extensions->last_call : $panels);
+	
+	$panels['my_custom_panel'] = new Eedt_panel_model();
+	$panels['my_custom_panel']->set_name('my_custom_panel');
+	$panels['my_custom_panel']->set_button_label("Toolbar button label");
+	$panels['my_custom_panel']->set_panel_contents($this->EE->load->view('custom_view', $vars, TRUE));
+        $panels['memory_history']->add_js(URL_THIRD_THEMES . 'my_custom_panel/js/script1.js');
+        $panels['memory_history']->add_js(URL_THIRD_THEMES . 'my_custom_panel/js/script2.js');
+        $panels['memory_history']->add_css(URL_THIRD_THEMES . 'my_custom_panel/css/styles1.css');
+        $panels['memory_history']->add_css(URL_THIRD_THEMES . 'my_custom_panel/css/styles2.css');
+        $panels['memory_history']->set_injection_point(Eedt_panel_model::PANEL_AFTER_TOOLBAR);
+
+	return $panels;
+}
+```
