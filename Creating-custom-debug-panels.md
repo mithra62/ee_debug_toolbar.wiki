@@ -93,11 +93,11 @@ public function ee_debug_toolbar_add_panel(array $panels, array $view)
 	$panels['my_custom_panel']->set_name('my_custom_panel');
 	$panels['my_custom_panel']->set_button_label("Toolbar button label");
 	$panels['my_custom_panel']->set_panel_contents($this->EE->load->view('custom_view', $vars, TRUE));
-        $panels['memory_history']->add_js(URL_THIRD_THEMES . 'my_custom_panel/js/script1.js');
-        $panels['memory_history']->add_js(URL_THIRD_THEMES . 'my_custom_panel/js/script2.js');
-        $panels['memory_history']->add_css(URL_THIRD_THEMES . 'my_custom_panel/css/styles1.css');
-        $panels['memory_history']->add_css(URL_THIRD_THEMES . 'my_custom_panel/css/styles2.css');
-        $panels['memory_history']->set_injection_point(Eedt_panel_model::PANEL_AFTER_TOOLBAR);
+        $panels['my_custom_panel']->add_js(URL_THIRD_THEMES . 'my_custom_panel/js/script1.js');
+        $panels['my_custom_panel']->add_js(URL_THIRD_THEMES . 'my_custom_panel/js/script2.js');
+        $panels['my_custom_panel']->add_css(URL_THIRD_THEMES . 'my_custom_panel/css/styles1.css');
+        $panels['my_custom_panel']->add_css(URL_THIRD_THEMES . 'my_custom_panel/css/styles2.css');
+        $panels['my_custom_panel']->set_injection_point(Eedt_panel_model::PANEL_AFTER_TOOLBAR);
 
 	return $panels;
 }
