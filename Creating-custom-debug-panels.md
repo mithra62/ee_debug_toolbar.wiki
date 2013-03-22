@@ -81,7 +81,7 @@ We've also used the `$this->EE->load->view('custom_view', $vars, TRUE)` to fetch
 
 If your custom panel requires its own JS & CSS files, there are setter methods on the `Eedt_panel_model` that will allow you to specify as many as you want. You can even break out of the 'panel' paradigm (eg: creating a permanent overlay - See the bundled [Memory History extension](https://github.com/mithra62/ee_debug_toolbar/blob/hookah/system/expressionengine/third_party/eedt_memory_history/ext.eedt_memory_history.php) by specifying the panel injection point.
 
-See [[The Panel Model]] for full PHP API reference and also the [[Javascript Reference]] to learn about the various events and utilities available once your JS has loaded..
+See [[The Panel Model]] for full PHP API reference and also the [[Javascript Reference]] to learn about the various events and utilities available once your JS has loaded.
 
 ```php
 <?php
@@ -101,4 +101,25 @@ public function ee_debug_toolbar_add_panel(array $panels, array $view)
 
 	return $panels;
 }
+```
+
+In your JS file (eg: `my_custom_panel/js/script1.js` as above) you could then have the following to allow you to add some interactivity:
+
+```javascript
+eedt.on('my_custom_panel', 'init', function(domNode, panel){
+    //Your code for when the panel initialises (ie: toolbar button click)
+
+    //Fetch some data from the server
+    eedt.ajax('My_custom_panel_ext', 'my_custom_method', function(data){
+        //Code
+    });
+});
+
+eedt.on('my_custom_panel', 'open', function(domNode, panel){
+    //Your code for when the panel opens
+});
+
+eedt.on('my_custom_panel', 'close', function(domNode, panel){
+    //Your code for when the panel closes
+});
 ```
