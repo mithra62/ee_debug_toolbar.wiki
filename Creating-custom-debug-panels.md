@@ -103,7 +103,9 @@ public function ee_debug_toolbar_add_panel(array $panels, array $view)
 }
 ```
 
-In your JS file (eg: `my_custom_panel/js/script1.js` as above) you could then have the following to allow you to add some interactivity:
+## Add interactivity with JavaScript
+
+Below is an example of what you could put in your JS file to add a bit of interactivity to various panel events:
 
 ```javascript
 eedt.on('my_custom_panel', 'init', function(domNode, panel){
