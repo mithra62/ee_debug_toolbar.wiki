@@ -1,3 +1,2 @@
-1.0 Release???!? 
-
-# When it's *done*!
+## 1.0 (RC1)
+*Released March 22, 2013*
