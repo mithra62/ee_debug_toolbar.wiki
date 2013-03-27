@@ -6,6 +6,7 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 * [[Installation]]
 * [[Configure]]
 * [[Changelog]]
+* [[Contributing]]
 
 ## Panel Documentation
 * [Copyright](https://github.com/mithra62/ee_debug_toolbar/wiki/Copyright Panel)
@@ -21,6 +22,7 @@ EE Debug Toolbar adds an unobtrusive interface for debugging output on an [Expre
 * [[Performance Alerts]]
 * [[Minimal]]
 * [[Memory History]]
+* [[Log Viewer]]
 
 ## Developers
 * [[Creating custom debug panels]]
