@@ -12,7 +12,12 @@ The below are the performance points tracked:
 3. Execution Time
 
 ### Configure
-You can position the Memory History graph in any of the 4 quadrants, top left, top right, bottom left, or bottom right. 
+You can position the Memory History graph in any of the 4 quadrants:
+
+* top left
+* top right
+* bottom left
+* bottom right. 
 
 You can change these values either in the EEDT Settings page or through EEDT Config Overrides like the below:
 
