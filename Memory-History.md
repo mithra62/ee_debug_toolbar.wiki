@@ -5,6 +5,8 @@ Memory History is *not* a traditional panel extension. Instead of adding a panel
 
 > Keep in mind that the data is locked to your ExpressionEngine session ID so logging in/out will reset the tracking statistics. 
 
+The tracking data is cached in the database for 4 hours. 
+
 ### Tracked Performance Points
 * Memory Usage 
 * Query Count
