@@ -8,6 +8,6 @@ Memory History is *not* a traditional panel extension. Instead of adding a panel
 The tracking data is cached in the database for 4 hours. 
 
 ### Tracked Performance Points
-* Memory Usage 
-* Query Count
-* Execution Time
+1 Memory Usage 
+2 Query Count
+3 Execution Time
