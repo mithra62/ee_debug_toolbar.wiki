@@ -25,3 +25,6 @@ You can change these values either in the EEDT Settings page or through EEDT Con
 <?php
 $config['ee_debug_toolbar']['memory_history_position'] = 'top right';
 ```
+
+### Example
+![](http://eeinsider.com/static/images/ee_debug_toolbar_extension_1.png)
