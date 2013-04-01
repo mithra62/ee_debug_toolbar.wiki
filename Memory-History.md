@@ -5,9 +5,18 @@ Memory History is *not* a traditional panel extension. Instead of adding a panel
 
 > Keep in mind that the data is locked to your ExpressionEngine session ID so logging in/out will reset the tracking statistics. 
 
-The tracking data is cached in the database for 4 hours. 
+The below are the performance points tracked:
 
-### Tracked Performance Points
 1. Memory Usage 
 2. Query Count
 3. Execution Time
+
+### Configure
+You can position the Memory History graph in any of the 4 quadrants, top left, top right, bottom left, or bottom right. 
+
+You can change these values either in the EEDT Settings page or through EEDT Config Overrides like the below:
+
+```php
+<?php
+$config['ee_debug_toolbar']['memory_history_position'] = 'top right';
+```
