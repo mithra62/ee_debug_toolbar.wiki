@@ -1,4 +1,4 @@
-The Performance Alerts extension for the EE Debug Toolbar (EEDT) is designed to point out specific points of interest in an ExpressionEngine site where performance is an issue. It comes bundled with EEDT and is available on every installation. 
+The Performance Alerts extension for the Debug Toolbar (EEDT) is designed to point out specific points of interest in an ExpressionEngine site where performance is an issue. It comes bundled with EEDT and is available on every installation. 
 
 ### Overview
 Performance Alerts will inspect your ExpressionEngine debug info and modify EEDT to show which items are concerning. The basic idea is that a website should be fast and responsive so anything that takes longer than XX is an issue. There are 4 points of interest:
