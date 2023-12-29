@@ -1,4 +1,4 @@
-The ExpressionEngine Developer Toolbar (EEDT) loads a javascript library called `eedt.js`. The `eedt.js` library handles the entire EEDT lifecycle but also exposes an API that allows you to do the following:
+The Debug Toolbar (EEDT) loads a javascript library called `eedt.js`. The `eedt.js` library handles the entire EEDT lifecycle but also exposes an API that allows you to do the following:
 
 * Listen for toolbar events, such as _init_ and _ready_
 * Listen for panel events, such as _init_, _open_ and _close_
