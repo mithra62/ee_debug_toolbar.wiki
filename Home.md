@@ -20,9 +20,7 @@ Debug Toolbar adds an unobtrusive interface for debugging output on an [Expressi
 ## Bundled Extensions
 
 * [[Performance Alerts]]
-* [[Minimal]]
 * [[Memory History]]
-* [[Log Viewer]]
 
 ## Developers
 * [[Creating custom debug panels]]
