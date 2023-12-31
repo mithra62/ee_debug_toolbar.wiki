@@ -5,7 +5,7 @@ The Garbage Collection library is loaded just like any other CodeIgniter library
 
 ### Example
 
-        $gc = new GarbageCollection;
+        $gc = new \DebugToolbar\Toolbar\GarbageCollection;
         $gc->run();
 
 
