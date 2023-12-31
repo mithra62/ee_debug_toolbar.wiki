@@ -5,8 +5,8 @@ The Garbage Collection library is loaded just like any other CodeIgniter library
 
 ### Example
 
-	$this->EE->load->library('ee_toolbar_gc', null, 'garbage_collection');
-	$this->EE->garbage_collection->run();
+        $gc = new GarbageCollection;
+        $gc->run();
 
 
 ## Methods
