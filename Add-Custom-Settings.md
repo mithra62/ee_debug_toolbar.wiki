@@ -18,21 +18,18 @@ You'll have to create 2 Extensions for your EEDT Add-on
 
 This hook is to tell EEDT what your settings are and what values to use by default:
 
+> Be sure to always check for `ee()->extensions->last_call` like in the below to ensure you get all the other set settings.
+
 ```php
-namespace DebugToolbar\PerfAlerts\Extensions;
+namespace DebugToolbar\MemoryHistory\Extensions;
 
 class EeDebugToolbarInitSettings extends AbstractHook
 {
     /**
-     * The extensions settings if none exist
-     * @var array
+     * @var array|string[]
      */
-    public array $default_settings = [
-        'max_exec_time' => 0.5,
-        'max_memory' => 30,
-        'max_queries' => 100,
-        'max_sql_time' => 0.1,
-        'max_query_time' => 0.01
+    protected array $default_settings = [
+        'memory_history_position' => "top right",
     ];
 
     /**
