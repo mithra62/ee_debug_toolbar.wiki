@@ -12,10 +12,10 @@ Debug Toolbar adds an unobtrusive interface for debugging output on an [Expressi
 * [[Copyright Panel]]
 * [[Variables Panel]]
 * [[Files Panel]]
-* [Memory](https://github.com/mithra62/ee_debug_toolbar/wiki/Memory Panel)
-* [Benchmarks](https://github.com/mithra62/ee_debug_toolbar/wiki/Benchmarks Panel)
-* [Configuration](https://github.com/mithra62/ee_debug_toolbar/wiki/Configuration Panel)
-* [Database](https://github.com/mithra62/ee_debug_toolbar/wiki/Database Panel)
+* [[Memory Panel]]
+* [[Benchmarks Panel]]
+* [[Configuration Panel]]
+* [[Database Panel]]
 
 ## Bundled Extensions
 
