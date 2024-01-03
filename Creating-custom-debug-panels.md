@@ -23,7 +23,7 @@ __Views__
 Its always important to keep your code organized, so we recommend you use CodeIgniter's view loading system to load your panel contents.  In order to have your panel contents loaded within your panel you must return your view as a string, so ensure that when calling the `setPanelContents` method, you call ExpressionEngine's `load->view()` method with a third argument of `TRUE` to indicate to the loader that you want the view returned as a string.
 
     $panel = new Model();
-    $panel->setPanelContents($this->EE->load->view("view_name", [], true);
+    $panel->setPanelContents(ee()->load->view("view_name", [], true);
 
 ## Create an ExpressionEngine extension
 First step is to simply create your panel extension. If unsure, checkout the official [ExpressionEngine docs](http://ellislab.com/expressionengine/user-guide/development/extensions.html).
@@ -74,7 +74,7 @@ As you can see, the `ee_debug_toolbar_add_panel` method is called with two argum
 
 In order to create a panel, we simply need to instantiate a new `DebugToolbar\Panels\Model`, set some properties such as name, labels etc, add it onto the `$panels` array and then return it. See [[The Panel Model]] for all available methods).
 
-We've also used the `$this->EE->load->view('custom_view', $vars, TRUE)` to fetch the panel contents from a PHP view file as a string.
+We've also used the `ee()->load->view('custom_view', $vars, TRUE)` to fetch the panel contents from a PHP view file as a string.
 
 ### Advanced usage
 
@@ -86,12 +86,12 @@ See [[The Panel Model]] for full PHP API reference and also the [[Javascript Ref
 <?php
 public function ee_debug_toolbar_add_panel(array $panels, array $view)
 {
-	$panels = ($this->EE->extensions->last_call != '' ? $this->EE->extensions->last_call : $panels);
+	$panels = (ee()->extensions->last_call != '' ? ee()->extensions->last_call : $panels);
 	
 	$panels['my_custom_panel'] = new Model();
 	$panels['my_custom_panel']->setName('my_custom_panel');
 	$panels['my_custom_panel']->setButtonLabel("Toolbar button label");
-	$panels['my_custom_panel']->set_panel_contents($this->EE->load->view('custom_view', $vars, TRUE));
+	$panels['my_custom_panel']->setPanelContents(ee()->load->view('custom_view', $vars, TRUE));
         $panels['my_custom_panel']->addJs(URL_THIRD_THEMES . 'my_custom_panel/js/script1.js');
         $panels['my_custom_panel']->addJs(URL_THIRD_THEMES . 'my_custom_panel/js/script2.js');
         $panels['my_custom_panel']->addCss(URL_THIRD_THEMES . 'my_custom_panel/css/styles1.css');
