@@ -21,6 +21,8 @@ Debug Toolbar adds an unobtrusive interface for debugging output on an [Expressi
 
 * [[Performance Alerts]]
 * [[Memory History]]
+* [[Log Viewer]]
+* [[Email]]
 
 ## Developers
 * [[Creating custom debug panels]]
