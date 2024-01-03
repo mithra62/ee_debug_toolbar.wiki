@@ -1,71 +1,71 @@
-The Toolbar Library is a traditional CodeIgniter library to help you in manipulating the Toolbar. 
+The Toolbar Service is a traditional ExpressionEngine Service to help you in manipulating the Toolbar. 
 
 ## Toolbar
 The Toolbar library is loaded just like any other CodeIgniter library.
 
 ### Example
 
-	$this->EE->load->library('toolbar');
-	$this->EE->toolbar->get_settings();
+	$toolbar =  ee('ee_debug_toolbar:ToolbarService');
+	$toolbar->getSettings();
 
 
 ## Methods
 Below are the available methods to you. 
 
-### get_settings()
+### getSettings()
 
-	get_settings()
+	getSettings()
 
 * __return__ - Array
 
 Returns the EEDT Settings
 
-### setup_files()
+### setupFiles()
 
-	setup_files(array $files)
+	setupFiles(array $files)
 
 * __$files__ - The files for the Files Toolbar
 * __return__ - Array
 
 Takes the included files and breaks up into mutli arrays for use in EEDT view
 
-### setup_queries()
+### setupQueries()
 
-	setup_queries()
-
-* __return__ - Array
-
-Sets up the CodeIgniter SQL output for use in EEDT view
-
-### setup_benchmarks()
-
-	setup_benchmarks()
+	setupQueries()
 
 * __return__ - Array
 
-Sets up the CodeIgniter Benchmark output for use in EEDT view
+Sets up the ExpressionEngine SQL output for use in EEDT view
 
-### format\_tmpl\_log()
+### setupBenchmarks()
 
-	format_tmpl_log(array $log)
+	setupBenchmarks()
+
+* __return__ - Array
+
+Sets up the ExpressionEngine Benchmark output for use in EEDT view
+
+### formatTmplLog()
+
+	formatTmplLog(array $log)
 
 * __$log__ - The ExpressionEngine Template Log
 * __return__ - Array
 
 Takes the ExpressionEngine Template Log and breaks it up for use in EEDT view and Graph JSON
 
-### format\_tmpl\_chart\_json()
+### formatTmplChartJson()
 
-	format_tmpl_chart_json(array $data)
+	formatTmplChartJson(array $data)
 
 * __$data__ - The ExpressionEngine Template Log data
 * __return__ - Array
 
 Creates the specialized array for the Template Graph and returns the JSON
 
-### filesize_format()
+### filesizeFormat()
 
-	filesize_format($val, $digits = 3, $mode = "SI", $bB = "B")
+	filesizeFormat($val, $digits = 3, $mode = "SI", $bB = "B")
 
 * __$val__ - The number, in bytes, you want to format
 * __$digits__ - The amount of decimal points to contain
@@ -73,17 +73,17 @@ Creates the specialized array for the Template Graph and returns the JSON
 
 Formats the given `$val` to a filesize
 
-### get_themes()
+### getThemes()
 
-	get_themes()
+	getThemes()
 
 * __return__ - Array
 
 Checks the system for the available themes and sets up as `$key => $value` array
 
-### create\_theme\_url
+### createThemeUrl
 
-	create_theme_url($theme, $sub_dir = '')
+	createThemeUrl($theme, $sub_dir = '')
 
 * __$theme__ - The theme directory name you want
 * __$sub\_dir__ - Any sub directory to append
@@ -91,9 +91,9 @@ Checks the system for the available themes and sets up as `$key => $value` array
 
 Creates the Theme asset URLs
 
-### fetch\_action\_id
+### fetchActionId
 
-	fetch_action_id($class, $method)
+	fetchActionId($class, $method)
 
 * __$class__ - Module class name
 * __$method__ - Class method
@@ -101,9 +101,9 @@ Creates the Theme asset URLs
 
 Returns the ACT for the given params
 
-### get\_action\_url
+### getActionUrl
 
-	get_action_url($method, $class = 'Ee_debug_toolbar')
+	getActionUrl($method, $class = 'Ee_debug_toolbar')
 
 * __$method__ - Module method name
 * __$class__ - Class name
@@ -111,9 +111,9 @@ Returns the ACT for the given params
 
 Returns the action URL for the given parameters 
 
-### create\_act\_url
+### createActUrl
 
-	create_act_url($act_method, $act_class = 'Ee_debug_toolbar_ext')
+	createActUrl($act_method, $act_class = 'Ee_debug_toolbar_ext')
 
 * __$act_method__ - Module method name
 * __$act_class__ - Class name
@@ -121,9 +121,9 @@ Returns the action URL for the given parameters
 
 Creates the URL for the EEDT ACT router for use by extensions
 
-### cache\_panels
+### cachePanels
 
-	cache_panels(array $panels, $path)
+	cachePanels(array $panels, $path)
 
 * __$panels__ - Array of the complete panel data
 * __$path__ - Path to save the XML file
@@ -131,17 +131,17 @@ Creates the URL for the EEDT ACT router for use by extensions
 
 Takes the panel data and writes them to $path
 
-### make\_cache\_filename
+### makeCacheFilename
 
-	make_cache_filename()
+	makeCacheFilename()
 
 * __return__ - String
 
 Creates the Toolbar panel cache filename
 
-### js_config
+### jsConfig
 
-	js_config($vars = array())
+	jsConfig($vars = array())
 
 * __$vars__ - The JS object used for creating the graph
 * __return__ - String
