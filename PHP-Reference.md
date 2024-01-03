@@ -10,6 +10,6 @@ ee()->load->add_package_path(PATH_THIRD . 'ee_debug_toolbar/');
 ```
 
 * [[The Panel Model]]
-* [[Toolbar Library]]
+* [[Toolbar Service]]
 * [[Garbage Collection]]
 * [[Output Helpers]]
