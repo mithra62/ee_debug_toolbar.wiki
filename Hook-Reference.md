@@ -6,7 +6,7 @@ This hook is called in the main extension after the internal panels (`$panel_dat
 ```php
 <?php
 if (ee()->extensions->active_hook('ee_debug_toolbar_add_panel') === TRUE) {
-	$panel_data = ee()->extensions->call('ee_debug_toolbar_add_panel', $panel_data, $vars);
+    $panel_data = ee()->extensions->call('ee_debug_toolbar_add_panel', $panel_data, $vars);
 }
 ```
 
@@ -16,7 +16,7 @@ This hook is ran after *all* the panels are processed and created including thir
 ```php
 <?php
 if (ee()->extensions->active_hook('ee_debug_toolbar_mod_panel') === TRUE) {
-	$panel_data = ee()->extensions->call('ee_debug_toolbar_mod_panel', $panel_data, $vars);
+    $panel_data = ee()->extensions->call('ee_debug_toolbar_mod_panel', $panel_data, $vars);
 }
 ```
 
@@ -26,7 +26,7 @@ This hook is ran after the remaining view data and the above 2 hooks have ran. T
 ```php
 <?php
 if ($this->EE->extensions->active_hook('ee_debug_toolbar_mod_view') === TRUE) {
-	$vars = ee()->extensions->call('ee_debug_toolbar_mod_view', $vars);
+    $vars = ee()->extensions->call('ee_debug_toolbar_mod_view', $vars);
 }
 ```
 
@@ -35,7 +35,7 @@ This hook is passed the entire raw HTML used to create the Toolbar.
 ```php
 <?php
 if (ee()->extensions->active_hook('ee_debug_toolbar_modify_output') === TRUE) {
-	$toolbar_html = ee()->extensions->call('ee_debug_toolbar_modify_output', $toolbar_html);
+    $toolbar_html = ee()->extensions->call('ee_debug_toolbar_modify_output', $toolbar_html);
 }
 ```
 
@@ -45,8 +45,8 @@ This hook is used so you can store your extension's settings within the EEDT set
 ```php
 <?php
 if (ee()->extensions->active_hook('ee_debug_toolbar_init_settings') === TRUE) {
-	$defaults = ee()->extensions->call('ee_debug_toolbar_init_settings', $defaults);
-	ee()->debug_settings->set_defaults($defaults);
+    $defaults = ee()->extensions->call('ee_debug_toolbar_init_settings', $defaults);
+    ee()->debug_settings->set_defaults($defaults);
 }
 ```
 
@@ -55,6 +55,6 @@ This hook allows you to add additional table rows to the settings form
 ```php
 <?php
 if (ee()->extensions->active_hook('ee_debug_toolbar_settings_form') === TRUE) {
-	ee()->extensions->call('ee_debug_toolbar_settings_form');
+    ee()->extensions->call('ee_debug_toolbar_settings_form');
 }
 ```
