@@ -1,4 +1,4 @@
-The Eedt\_panel\_model API is your gateway for creating a fully customizable debugging front end.
+The DebugToolbar\Panels\Model API is your gateway for creating a fully customizable debugging front end.
 
 ## Eedt\_panel_model
 
