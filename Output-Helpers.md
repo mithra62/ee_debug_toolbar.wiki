@@ -1,4 +1,4 @@
-The Output Helpers are a collection of functions to help you in creating a consistent output with the main Toolbar and other EEDT extensions. You load the helpers just like any other CodeIgniter helper:
+The Output Helpers are a collection of functions to help you in creating a consistent output with the main Toolbar and other EEDT extensions. You load the helpers just like any other ExpressionEngine helper:
 
 ### Example
     ee()->load->helpers('eedt_output');
