@@ -1,38 +1,36 @@
-The DebugToolbar\Panels\Model API is your gateway for creating a fully customizable debugging front end.
+The `DebugToolbar\Panels\Model` API is your gateway for creating a fully customizable debugging front end.
 
-## Eedt\_panel_model
-
-> You can *not* instantiate this class using the CI load mechanism. It has to be instantiated directly like the example.
+## DebugToolbar\Panels\Model
 
 ### Example
 
-	$panel = new Eedt_panel_model;
-	$pane->set_name('my_panel_name');
+	$panel = new DebugToolbar\Panels\Model;
+	$pane->setName('my_panel_name');
 
 
 ## Methods
 Below are the available methods to you. 
 
-### set_name()
+### setName()
 
-	set_name($name)
+	setName($name)
 
 * __$name__ - Panel name. Toolbar short name (used in CSS and JS targeting)
 * __return__ - Null
 
 Set panel short name
 
-### get_name()
+### getHame()
 
-	get_name()
+	getName()
 
 * __return__ - String
 
 Get panel short name
 
-### get_target()
+### getTarget()
 
-	get_target()
+	getTarget()
 
 * __return__ - String
 
