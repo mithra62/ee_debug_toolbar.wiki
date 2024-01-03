@@ -17,7 +17,7 @@ __Ajax communication__
 The `eedt` JS library provides convenience methods for communicating with your PHP scripts. It is important to remember that any performance measurements you make during the AJAX request will be for the __wrong__ page request, since the page load will have already occurred.
 
 __Not just panels__
-Although the name might be misleading, if you are looking to create a front end debugging widget that does not conform to the 'panel' paradigm (ie: open/closes on toolbar button click) you still need to create an `Eedt_panel_model` instance. Once instantiated, simply change the panel injection point to be outside the toolbar.
+Although the name might be misleading, if you are looking to create a front end debugging widget that does not conform to the 'panel' paradigm (ie: open/closes on toolbar button click) you still need to create an `DebugToolbar\Panels\Model` instance. Once instantiated, simply change the panel injection point to be outside the toolbar.
 
 __Views__
 Its always important to keep your code organized, so we recommend you use CodeIgniter's view loading system to load your panel contents.  In order to have your panel contents loaded within your panel you must return your view as a string, so ensure that when calling the `setPanelContents` method, you call ExpressionEngine's `load->view()` method with a third argument of `TRUE` to indicate to the loader that you want the view returned as a string.
