@@ -9,7 +9,7 @@ Debug Toolbar adds an unobtrusive interface for debugging output on an [Expressi
 * [[Contributing]]
 
 ## Panel Documentation
-* [Copyright Panel]
+* [[Copyright Panel]]
 * [Variables](https://github.com/mithra62/ee_debug_toolbar/wiki/Variables Panel)
 * [Files](https://github.com/mithra62/ee_debug_toolbar/wiki/Files Panel)
 * [Memory](https://github.com/mithra62/ee_debug_toolbar/wiki/Memory Panel)
