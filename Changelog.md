@@ -1,6 +1,6 @@
 ## 2.0.0 (Alpha 2)
 *Released January 3rd, 2024*
-- Refactors codebase to modern standards (namespaces, PSR12, etc)
+- Refactors codebase to modern standards (namespaces, PSR12, strict typing, etc)
 - Adds Email Panel
 - Adds Error Handler Panel
 - Removes Log Viewer
