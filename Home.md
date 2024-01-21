@@ -7,6 +7,7 @@ Debug Toolbar adds an unobtrusive interface for debugging output on an [Expressi
 * [[Configure]]
 * [[Changelog]]
 * [[Contributing]]
+* [[Performance Alerts]]
 
 ## Panel Documentation
 * [[Copyright Panel]]
@@ -19,7 +20,6 @@ Debug Toolbar adds an unobtrusive interface for debugging output on an [Expressi
 
 ## Bundled Extensions
 
-* [[Performance Alerts]]
 * [[Memory History]]
 * [[Log Viewer]]
 * [[Email]]
