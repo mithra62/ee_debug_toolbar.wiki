@@ -22,9 +22,3 @@ $config['ee_debug_toolbar']['max_sql_time'] = 0.1;
 $config['ee_debug_toolbar']['max_query_time'] = 0.01;
 ```
 
-### Slow Query Viewer
-Performance Alerts adds an update to the Database panel to show which queries are possible performance issues. Clicking on "Slow Queries" will list said queries. 
-
-### Duplicate Query Viewer
-See which queries are duplicates and where they're being called from.
-
