@@ -1,3 +1,18 @@
+## 2.0.0 (Alpha 3)
+*Released January 21st, 2024*
+- Add Warning for Debug Mode On Settings [#87](https://github.com/mithra62/ee_debug_toolbar/issues/87)
+- Move Garbage Collection to Service [#86](https://github.com/mithra62/ee_debug_toolbar/issues/86)
+- Move XML Library to Service [#85](https://github.com/mithra62/ee_debug_toolbar/issues/85)
+- Add Large Query Sub Panel[#82](https://github.com/mithra62/ee_debug_toolbar/issues/82)
+- Tabs all the Things![#81](https://github.com/mithra62/ee_debug_toolbar/issues/81)
+- Open Up to Non Super Admin [#78](https://github.com/mithra62/ee_debug_toolbar/issues/78)
+- Lock Down Panel ACT[#77](https://github.com/mithra62/ee_debug_toolbar/issues/77)
+- Let Panel objects declare visibility [#69](https://github.com/mithra62/ee_debug_toolbar/issues/69)
+- In Depth Template(s) List [#73](https://github.com/mithra62/ee_debug_toolbar/issues/73)
+- Merge Perf Alerts into Core [#72](https://github.com/mithra62/ee_debug_toolbar/issues/72)
+- Extension Acts to Module Acts [#68](https://github.com/mithra62/ee_debug_toolbar/issues/68)
+- Error Log Panel [#76](https://github.com/mithra62/ee_debug_toolbar/issues/76)
+
 ## 2.0.0 (Alpha 2)
 *Released January 3rd, 2024*
 - Refactors codebase to modern standards (namespaces, PSR12, strict typing, etc)
