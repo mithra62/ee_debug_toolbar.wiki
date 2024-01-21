@@ -11,3 +11,9 @@ if (ee()->extensions->active_hook('before_response_send_output') === true) {
 }
 ```
 
+### Updating
+
+During the Alpha phase, the previous version should be completely uninstalled through ExpressionEngine and, ideally, the files removed, before installing the latest version. 
+
+Once the Beta starts, Updating should follow ExpressionEngine norms.
+
