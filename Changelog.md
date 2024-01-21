@@ -4,7 +4,7 @@
 - Move Garbage Collection to Service [#86](https://github.com/mithra62/ee_debug_toolbar/issues/86)
 - Move XML Library to Service [#85](https://github.com/mithra62/ee_debug_toolbar/issues/85)
 - Add Large Query Sub Panel[#82](https://github.com/mithra62/ee_debug_toolbar/issues/82)
-- Tabs all the Things![#81](https://github.com/mithra62/ee_debug_toolbar/issues/81)
+- Tabs all the Things! [#81](https://github.com/mithra62/ee_debug_toolbar/issues/81)
 - Open Up to Non Super Admin [#78](https://github.com/mithra62/ee_debug_toolbar/issues/78)
 - Lock Down Panel ACT[#77](https://github.com/mithra62/ee_debug_toolbar/issues/77)
 - Let Panel objects declare visibility [#69](https://github.com/mithra62/ee_debug_toolbar/issues/69)
