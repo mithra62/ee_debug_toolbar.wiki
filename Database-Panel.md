@@ -5,3 +5,9 @@ To override the Database Panel use the key `database` with the `ee_debug_toolbar
 
 ### Example
 ![Database Panel Example](https://github.com/mithra62/ee_debug_toolbar/assets/1008036/079a59fb-6046-48d3-8515-c5a158d7f18f)
+
+### Slow Query Viewer
+Performance Alerts adds an update to the Database panel to show which queries are possible performance issues. Clicking on "Slow Queries" will list said queries. 
+
+### Duplicate Query Viewer
+See which queries are duplicates and where they're being called from.
