@@ -14,7 +14,7 @@ Doing this requires 2 hooks be used in order to, first, register your settings w
 
 You'll have to create 2 Extensions for your EEDT Add-on
 
-#### `ee_debug_toolbar_init_settings`
+#### `eedt_init_settings`
 
 This hook is to tell EEDT what your settings are and what values to use by default:
 
@@ -44,7 +44,7 @@ class EeDebugToolbarInitSettings extends AbstractHook
 }
 ```
 
-#### `ee_debug_toolbar_settings_form`
+#### `eedt_settings_form`
 
 This hook allows complete access to the EEDT Settings form object. Note the Form object is an instance of the [ExpressionEngine CP/Form Service](https://docs.expressionengine.com/latest/development/services/cp-form.html)
 
