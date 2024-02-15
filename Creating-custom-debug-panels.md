@@ -38,8 +38,8 @@ public function activate_extension()
 
     $data[] = [
         'class' => 'My_custom_panel_ext',
-        'method' => 'ee_debug_toolbar_add_panel',
-        'hook' => 'ee_debug_toolbar_add_panel',
+        'method' => 'eedt_add_panel',
+        'hook' => 'eedt_add_panel',
         'settings' => '',
         'priority' => 500,
         'version' => $this->version,
@@ -52,11 +52,11 @@ public function activate_extension()
 }
 ```
 
-In this instance we specified for the hook to call a method called `ee_debug_toolbar_add_panel`. Here is what our method could look like:
+In this instance we specified for the hook to call a method called `eedt_add_panel`. Here is what our method could look like:
 
 ```php
 <?php
-public function ee_debug_toolbar_add_panel(array $panels, array $vars)
+public function eedt_add_panel(array $panels, array $vars)
 {
 	$panels = (ee()->extensions->last_call != '' ? ee()->extensions->last_call : $panels);
 	
@@ -70,7 +70,7 @@ public function ee_debug_toolbar_add_panel(array $panels, array $vars)
 }
 ```
 
-As you can see, the `ee_debug_toolbar_add_panel` method is called with two arguments. The first argument is the panel array and the second is a collection of toolbar settings and values for use by our panel.
+As you can see, the `eedt_add_panel` method is called with two arguments. The first argument is the panel array and the second is a collection of toolbar settings and values for use by our panel.
 
 In order to create a panel, we simply need to instantiate a new `DebugToolbar\Panels\Model`, set some properties such as name, labels etc, add it onto the `$panels` array and then return it. See [[The Panel Model]] for all available methods).
 
@@ -84,7 +84,7 @@ See [[The Panel Model]] for full PHP API reference and also the [[Javascript Ref
 
 ```php
 <?php
-public function ee_debug_toolbar_add_panel(array $panels, array $view)
+public function eedt_add_panel(array $panels, array $view)
 {
 	$panels = (ee()->extensions->last_call != '' ? ee()->extensions->last_call : $panels);
 	
