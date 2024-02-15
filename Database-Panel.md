@@ -4,7 +4,7 @@ The Database Panel of the ExpressionEngine Debug Toolbar (EEDT) lists out all th
 To override the Database Panel use the key `database` with the `ee_debug_toolbar_mod_panel` hook.
 
 ### Example
-![Database Panel Example](https://github.com/mithra62/ee_debug_toolbar/assets/1008036/079a59fb-6046-48d3-8515-c5a158d7f18f)
+![Database Panel Example](https://github.com/mithra62/ee_debug_toolbar/assets/1008036/2cf82b82-bed8-4073-ae62-c94d211d1634)
 
 ### Slow Query Viewer
 Performance Alerts adds an update to the Database panel to show which queries are possible performance issues. Clicking on "Slow Queries" will list said queries. 
