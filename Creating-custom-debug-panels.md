@@ -1,4 +1,4 @@
-The Debug Toolbar (EEDT) is fully extensible and adding your own debug panels can be done from any ExpressionEngine Add-on Extension. Creating custom Debug Toolbar (EEDT) panels starts with creating an extension that listens for the `ee_debug_toolbar_add_panel` hook. Your extension then simply needs to create an instance of the `DebugToolbar\Panels\Model` class and customize it to your needs.
+The Debug Toolbar (EEDT) is fully extensible and adding your own debug panels can be done from any ExpressionEngine Add-on Extension. Creating custom Debug Toolbar (EEDT) panels starts with creating an extension that listens for the `eedt_add_panel` hook. Your extension then simply needs to create an instance of the `DebugToolbar\Panels\Model` class and customize it to your needs.
 
 A rough outline of the process:
 
@@ -28,7 +28,7 @@ Its always important to keep your code organized, so we recommend you use CodeIg
 ## Create an ExpressionEngine extension
 First step is to simply create your panel extension. If unsure, checkout the official [ExpressionEngine docs](http://ellislab.com/expressionengine/user-guide/development/extensions.html).
 
-The extension hook used when creating the extension is called `ee_debug_toolbar_add_panel`.  Your activate extension method could look like this:
+The extension hook used when creating the extension is called `eedt_add_panel`.  Your activate extension method could look like this:
 
 ```php
 <?php
