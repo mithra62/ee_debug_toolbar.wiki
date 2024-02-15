@@ -4,4 +4,4 @@ The Files Panel for the Debug Toolbar (EEDT) displays various details about all 
 To override the Files Panel use the key `files` with the `ee_debug_toolbar_mod_panel` hook.
 
 ### Example
-![Files Panel](https://github.com/mithra62/ee_debug_toolbar/assets/1008036/17da963d-57c3-4a8e-8e84-2c9dfbd2628e)
+![Files Panel](https://github.com/mithra62/ee_debug_toolbar/assets/1008036/639ea110-8cfa-476e-9ec7-c2b49341ff0a)
