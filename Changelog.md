@@ -1,3 +1,14 @@
+## 2.0.0 (Beta 1)
+*Released February 15th, 2024*
+- Adds: Abstract Cache Path [#95](https://github.com/mithra62/ee_debug_toolbar/issues/95)
+- Adds: Warn on Non Super Admin Access [#97](https://github.com/mithra62/ee_debug_toolbar/issues/97)
+- Change: Renamed Add-on colloquial name to `eedt` to save keystrokes [#89](https://github.com/mithra62/ee_debug_toolbar/issues/89)
+- Change: `SELF` => `EESELF` Constant use [#94](https://github.com/mithra62/ee_debug_toolbar/issues/89)
+- Change: All EE hooks use `eedt_*` prefix instead of `ee_debug_toolbar_*` 
+- Fixed: Issue with Error Extension and uninstalled Toolbar [#91](https://github.com/mithra62/ee_debug_toolbar/issues/91)
+- Fixed: Issue with EE Pro Conflicting with Toolbar [#90](https://github.com/mithra62/ee_debug_toolbar/issues/90)
+- Fixed: Channel Form incompatibility [#96](https://github.com/mithra62/ee_debug_toolbar/issues/96)
+
 ## 2.0.0 (Alpha 3)
 *Released January 21st, 2024*
 - Add Warning for Debug Mode On Settings [#87](https://github.com/mithra62/ee_debug_toolbar/issues/87)
