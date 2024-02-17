@@ -1,3 +1,8 @@
+## 2.0.1 (Beta 1)
+*Released February 17th, 2024*
+- Fixed: Migration(s) and getExtensionClass() error [#100](https://github.com/mithra62/ee_debug_toolbar/issues/100)
+- Fixed: Missing eedt_init_settings Hook [#101](https://github.com/mithra62/ee_debug_toolbar/issues/101)
+
 ## 2.0.0 (Beta 1)
 *Released February 15th, 2024*
 - Adds: Abstract Cache Path [#95](https://github.com/mithra62/ee_debug_toolbar/issues/95)
@@ -40,3 +45,4 @@
 ## 1.0.0 (RC1)
 *Released March 22, 2013*
 - Initial Release
+
