@@ -14,26 +14,26 @@ The convention for [Focus Lab LLC Master Config](https://github.com/focuslabllc/
 
 ```php
 <?php
-$env_config['ee_debug_toolbar']['theme'] = 'default';
+$env_config['eedt']['theme'] = 'default';
 ```
 
 or
 
 ```php
 <?php
-$env_config['ee_debug_toolbar']['theme'] = 'bootstrap';
+$env_config['eedt']['theme'] = 'bootstrap';
 ```
 
 The convention for EE Config:
 
 ```php
 <?php
-$config['ee_debug_toolbar']['theme'] = 'default';
+$config['eedt']['theme'] = 'default';
 ```
 
 or
 
 ```php
 <?php
-$config['ee_debug_toolbar']['theme'] = 'bootstrap';
+$config['eedt']['theme'] = 'bootstrap';
 ```
