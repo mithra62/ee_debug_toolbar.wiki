@@ -1,3 +1,15 @@
+## 2.1.0
+*Released August 12th, 2025*
+- Adds: Ability to remove specific config values from Config panel 
+- Adds: `display_member_ids` config override to allow setting the Toolbar to only show based on `member_id` [#118](https://github.com/mithra62/ee_debug_toolbar/issues/118)
+- Adds: `visibility` config override to set the Toolbar to only display under specific `REQ` domains [#119](https://github.com/mithra62/ee_debug_toolbar/issues/119)
+- Change: Email logging to break email(s) up into `.html`, `.txt`, and `.log` for more details and nuance
+- Change: Cookie output to break up domain [#114](https://github.com/mithra62/ee_debug_toolbar/issues/114)
+- Fixed: issue with config overrides
+- Fixed: Hotdog theme
+
+
+
 ## 2.0.1 (Beta 1)
 *Released February 17th, 2024*
 - Fixed: Migration(s) and `getExtensionClass()` error [#100](https://github.com/mithra62/ee_debug_toolbar/issues/100)
