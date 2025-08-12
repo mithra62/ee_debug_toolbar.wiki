@@ -3,6 +3,7 @@
 - Adds: Ability to remove specific config values from Config panel 
 - Adds: `display_member_ids` config override to allow setting the Toolbar to only show based on `member_id` [#118](https://github.com/mithra62/ee_debug_toolbar/issues/118)
 - Adds: `visibility` config override to set the Toolbar to only display under specific `REQ` domains [#119](https://github.com/mithra62/ee_debug_toolbar/issues/119)
+- Adds: `disable_internal_debugger` config override to suppress the internal debugger when/if the Toolbar should be suppressed
 - Change: Email logging to break email(s) up into `.html`, `.txt`, and `.log` for more details and nuance [#107](https://github.com/mithra62/ee_debug_toolbar/issues/107)
 - Change: Cookie output to break up domain [#114](https://github.com/mithra62/ee_debug_toolbar/issues/114)
 - Fixed: issue with config overrides [#111](https://github.com/mithra62/ee_debug_toolbar/issues/111)
