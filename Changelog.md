@@ -1,3 +1,8 @@
+## 2.1.1
+*Released August 13th, 2025*
+- Fixes: Settings Generates Error on JS Views [#122](https://github.com/mithra62/ee_debug_toolbar/issues/122)
+- Fixes: Duplicate Templates in Panel [#121](https://github.com/mithra62/ee_debug_toolbar/issues/121)
+
 ## 2.1.0
 *Released August 12th, 2025*
 - Adds: Ability to remove specific config values from Config panel 
